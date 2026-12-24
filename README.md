@@ -70,7 +70,7 @@
 
 ### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b>✨My 5 goals in 2027</b>
 
-- [ ] Ielts 7.0.
+- [ ] Ielts 7.0
 - [ ] 3 Papers International reputation
 - [ ] A trip to Europe and Da Nang
 - [ ] A product used by many people
